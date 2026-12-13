@@ -1,0 +1,508 @@
+{
+  "currency": "EUR",
+  "products": [
+    {
+      "id": "leonardo",
+      "name": "Leonardo",
+      "shortName": "Leonardo",
+      "hero": {
+        "image": "assets/envy-leonardo.webp",
+        "description": "Scrittura speculare e toni da carta antica.",
+        "tone": "dark",
+        "projection": [
+          0.525,
+          0.503,
+          0.358,
+          0.358
+        ],
+        "body": [
+          0.65,
+          0.43,
+          0.2
+        ],
+        "seam": [
+          0.19,
+          0.12,
+          0.07
+        ]
+      },
+      "glow": "#9a6928",
+      "shade": "#2a1a0b",
+      "edition": "Bassorilievo · serie limitata",
+      "price": {
+        "amount": 189,
+        "status": "example"
+      },
+      "story": "E se Leonardo avesse lasciato qualche appunto sul basket? Scritte da destra a sinistra, come le sue, e progetti immaginari del canestro, tutti disegnati da Filippo nel suo stile. Le parti in rilievo si sentono sotto le dita.",
+      "features": [
+        {
+          "label": "Superficie",
+          "value": "Dettagli in bassorilievo"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "assets/collection/leonardo-b.webp",
+          "label": "Vista principale",
+          "alt": "Leonardo di tre quarti, con scrittura speculare sulle fasce del pallone."
+        },
+        {
+          "image": "assets/collection/leonardo.webp",
+          "label": "Vista frontale",
+          "alt": "Leonardo di fronte, con il sigillo rosso e le annotazioni in rilievo."
+        }
+      ]
+    },
+    {
+      "id": "shark",
+      "name": "Shark",
+      "shortName": "Shark",
+      "hero": {
+        "image": "assets/envy-hero.webp",
+        "description": "Le fauci di uno squalo seguono le linee del pallone.",
+        "tone": "dark",
+        "projection": [
+          0.5,
+          0.473,
+          0.347,
+          0.347
+        ],
+        "body": [
+          0.51,
+          0.48,
+          0.41
+        ],
+        "seam": [
+          0.08,
+          0.08,
+          0.07
+        ]
+      },
+      "glow": "#606970",
+      "shade": "#16191c",
+      "edition": "Bassorilievo · serie limitata",
+      "price": {
+        "amount": 189,
+        "status": "example"
+      },
+      "story": "La livrea degli aerei della Seconda guerra mondiale: bocca di squalo, rivetti e fori di proiettile in rilievo. Un pallone da guardare e da toccare.",
+      "features": [
+        {
+          "label": "Superficie",
+          "value": "Rivetti e fori in bassorilievo"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "assets/collection/shark.webp",
+          "label": "Vista frontale",
+          "alt": "Shark di fronte, con occhi e fauci di squalo."
+        },
+        {
+          "image": "assets/collection/shark-b.webp",
+          "label": "Vista di tre quarti",
+          "alt": "Shark di tre quarti, con i rivetti e le fauci viste di lato."
+        }
+      ]
+    },
+    {
+      "id": "jellyfish",
+      "name": "Jellyfish",
+      "shortName": "Jellyfish",
+      "hero": {
+        "image": "assets/envy-jellyfish.webp",
+        "description": "Una medusa azzurra su fondo fucsia e giallo.",
+        "tone": "light",
+        "projection": [
+          0.497,
+          0.491,
+          0.256,
+          0.263
+        ],
+        "body": [
+          0.76,
+          0.13,
+          0.37
+        ],
+        "seam": [
+          0.99,
+          0.73,
+          0.29
+        ]
+      },
+      "glow": "#a53267",
+      "shade": "#2a0a1c",
+      "edition": "Serie limitata · tra i primi pezzi",
+      "price": {
+        "amount": 169,
+        "status": "example"
+      },
+      "story": "I colori del mare e le sue trasparenze, con le meduse che scorrono sugli spicchi. È uno dei primi palloni nati in Envy.",
+      "features": [
+        {
+          "label": "Motivo",
+          "value": "Meduse e trasparenze marine"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "assets/collection/jellyfish.webp",
+          "label": "Vista intera",
+          "alt": "Jellyfish per intero, con la medusa azzurra su fondo fucsia e giallo."
+        },
+        {
+          "image": "assets/collection/jellyfish-detail.webp",
+          "label": "Dettaglio della medusa",
+          "alt": "Macro della medusa e della grana della superficie del pallone Jellyfish."
+        }
+      ]
+    },
+    {
+      "id": "grass",
+      "name": "Green Court",
+      "shortName": "Grass",
+      "hero": {
+        "image": "assets/envy-grass.webp",
+        "description": "Verde prato, attraversato da linee bianche.",
+        "tone": "light",
+        "projection": [
+          0.492,
+          0.506,
+          0.292,
+          0.291
+        ],
+        "body": [
+          0.28,
+          0.43,
+          0.1
+        ],
+        "seam": [
+          0.81,
+          0.84,
+          0.53
+        ]
+      },
+      "glow": "#477122",
+      "shade": "#0e1a07",
+      "edition": "3 esemplari al mondo",
+      "price": {
+        "amount": 490,
+        "status": "example"
+      },
+      "tag": "3 esemplari",
+      "story": "Rivestito di erba sintetica: quando lo prendi in mano senti il prato. Un omaggio a chi divide la vita tra il campo da basket e quello da golf.",
+      "features": [
+        {
+          "label": "Superficie",
+          "value": "Erba sintetica"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "assets/collection/grass.webp",
+          "label": "Vista intera",
+          "alt": "Green Court per intero, con il rivestimento verde e le linee bianche."
+        },
+        {
+          "image": "assets/collection/grass-detail.webp",
+          "label": "Dettaglio del rivestimento",
+          "alt": "Macro dell’erba sintetica e delle linee bianche di Green Court."
+        }
+      ]
+    },
+    {
+      "id": "cyber",
+      "name": "Cyber Circuit",
+      "shortName": "Cyber",
+      "hero": {
+        "image": "assets/envy-cyber.webp",
+        "description": "Tracce di un circuito stampato in verde e giallo.",
+        "tone": "light",
+        "projection": [
+          0.493,
+          0.492,
+          0.371,
+          0.365
+        ],
+        "body": [
+          0.16,
+          0.5,
+          0.22
+        ],
+        "seam": [
+          0.11,
+          0.16,
+          0.08
+        ]
+      },
+      "glow": "#22613e",
+      "shade": "#06180e",
+      "edition": "Serie limitata",
+      "price": {
+        "amount": 169,
+        "status": "example"
+      },
+      "story": "Circuiti stampati inventati da Filippo, una pista alla volta: le schede elettroniche che, nella sua immaginazione, fanno partire il gioco.",
+      "features": [
+        {
+          "label": "Motivo",
+          "value": "Piste elettroniche disegnate da Filippo"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "assets/collection/cyber.webp",
+          "label": "Vista principale",
+          "alt": "Cyber Circuit con le piste gialle del circuito sulla superficie verde."
+        },
+        {
+          "image": "assets/collection/cyber-b.webp",
+          "label": "Seconda angolazione",
+          "alt": "Cyber Circuit da un’altra angolazione, con le piste che seguono gli spicchi del pallone."
+        }
+      ]
+    },
+    {
+      "id": "banana",
+      "name": "Banana Peel",
+      "shortName": "Banana",
+      "hero": {
+        "image": "assets/envy-banana.webp",
+        "description": "Il giallo di una banana matura, macchie comprese.",
+        "tone": "light",
+        "projection": [
+          0.506,
+          0.487,
+          0.296,
+          0.297
+        ],
+        "body": [
+          0.95,
+          0.71,
+          0.08
+        ],
+        "seam": [
+          0.84,
+          0.78,
+          0.51
+        ]
+      },
+      "glow": "#a88a1a",
+      "shade": "#2a2104",
+      "edition": "Profumato · serie limitata",
+      "price": {
+        "amount": 169,
+        "status": "example"
+      },
+      "story": "Giallo, con le macchie marroni di una buccia vera. Sembra solo un pallone giallo, finché non lo avvicini: profuma di banana.",
+      "features": [
+        {
+          "label": "Profumo",
+          "value": "Banana"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "assets/collection/banana.webp",
+          "label": "Vista principale",
+          "alt": "Banana Peel, con la superficie gialla e le macchie della buccia."
+        },
+        {
+          "image": "assets/collection/banana-b.webp",
+          "label": "Seconda angolazione",
+          "alt": "Banana Peel da un’altra angolazione, con le macchie della buccia e le linee chiare."
+        }
+      ]
+    }
+  ],
+  "times": {
+    "articles": [
+      {
+        "date": "Springfield, dicembre 1891",
+        "title": "Un professore appende due cesti di pesche e inventa un nuovo sport",
+        "lead": "James Naismith deve tenere occupata una classe d’inverno, al chiuso. Scrive tredici regole e le appende in palestra.",
+        "body": "I cesti hanno ancora il fondo: dopo ogni canestro qualcuno deve recuperare la palla. Il gioco si chiama semplicemente basket ball. Chissà se qualcuno, secoli prima, aveva già fatto lo stesso schizzo.",
+        "italic": "basket ball",
+        "image": {
+          "src": "assets/editorial/h-naismith.webp",
+          "alt": "James Naismith con un pallone e un cesto di pesche",
+          "width": 760,
+          "height": 1000,
+          "caption": "James Naismith con un pallone e un cesto di pesche, come quelli del primo canestro."
+        },
+        "productId": "leonardo"
+      },
+      {
+        "date": "Berlino, 1936",
+        "title": "Finale olimpica sotto la pioggia, su un campo all’aperto",
+        "body": "Il basket debutta ai Giochi e la finale si gioca su campi da tennis in terra, trasformati in fango. Stati Uniti 19, Canada 8: palleggiare è quasi impossibile.",
+        "image": {
+          "src": "assets/editorial/h-medaglia-1936.webp",
+          "alt": "Medaglia olimpica di Berlino",
+          "width": 1000,
+          "height": 977,
+          "caption": "La medaglia d’oro dei Giochi di Berlino 1936."
+        },
+        "productId": "grass"
+      },
+      {
+        "date": "Syracuse, 1954",
+        "title": "Ventiquattro secondi per tirare: il cronometro cambia il gioco",
+        "body": "Le squadre in vantaggio tenevano palla per minuti interi. Arriva il cronometro dei 24 secondi e le partite tornano veloci e piene di canestri.",
+        "image": {
+          "src": "assets/editorial/h-syracuse.webp",
+          "alt": "Foto di squadra dei Syracuse Nationals",
+          "width": 1000,
+          "height": 749,
+          "caption": "I Syracuse Nationals nella stagione 1958–59."
+        },
+        "productId": "cyber"
+      },
+      {
+        "date": "Indianapolis, fine anni Cinquanta",
+        "title": "Il pallone diventa arancione per farsi vedere",
+        "body": "Il marrone scuro si confondeva con il parquet e con il pubblico. Un allenatore propone un colore più acceso, e da allora il pallone da basket è arancione.",
+        "image": {
+          "src": "assets/editorial/h-butler-fieldhouse.webp",
+          "alt": "Veduta della Butler Fieldhouse di Indianapolis",
+          "width": 1000,
+          "height": 621,
+          "caption": "La Butler Fieldhouse di Indianapolis, la palestra di Tony Hinkle."
+        },
+        "productId": "banana"
+      },
+      {
+        "date": "Le prime palestre",
+        "title": "Nasce il tabellone, contro il pubblico",
+        "body": "Gli spettatori dalle balconate deviavano i tiri degli avversari. Per fermarli, dietro il cesto compare una tavola: il tabellone.",
+        "image": {
+          "src": "assets/editorial/h-primo-campo.webp",
+          "alt": "Un cesto appeso alla balconata della palestra",
+          "width": 514,
+          "height": 740,
+          "caption": "Il primo campo, a Springfield: il cesto appeso alla balconata.",
+          "style": "top-crop"
+        },
+        "productId": "shark"
+      },
+      {
+        "date": "Le regole del 1891",
+        "title": "Vietato correre con la palla in mano",
+        "body": "Nelle tredici regole originali la palla si poteva solo passare. Il palleggio arriverà dopo, quando i giocatori scoprono che possono avanzare facendola rimbalzare.",
+        "image": {
+          "src": "assets/editorial/h-regole-1891.webp",
+          "alt": "Riproduzione del documento delle prime regole del basket",
+          "width": 1000,
+          "height": 609,
+          "caption": "La prima stesura delle regole, dicembre 1891.",
+          "style": "document"
+        },
+        "productId": "leonardo"
+      },
+      {
+        "date": "Oggi, in Sardegna",
+        "title": "Un artista disegna palloni che gli altri invidiano",
+        "body": "Regolamentari, in pelle, dalla stessa fabbrica dei grandi marchi. Ma ognuno con una storia: meduse, squali, circuiti, perfino una buccia di banana che profuma.",
+        "image": {
+          "src": "assets/collection/jellyfish-detail.webp",
+          "alt": "Dettaglio della medusa dipinta sul pallone Jellyfish",
+          "width": 1000,
+          "height": 750,
+          "caption": "Jellyfish, dettaglio.",
+          "style": "color"
+        },
+        "productId": "jellyfish"
+      }
+    ],
+    "credits": [
+      "Dr. James Naismith.jpg",
+      "Olympic Gold Medal 1936.png",
+      "1958–59 Syracuse Nationals.jpeg",
+      "Hinkle Fieldhouse postcard – DPLA – 086c9d9feb30b0fa9ca61ab8734ab4ad.jpg",
+      "Firstbasketball.jpg",
+      "Naismith Rules of Basketball 1892 first draft.jpg"
+    ]
+  },
+  "accessories": [
+    {
+      "id": "pedana",
+      "name": "Pedana antipolvere",
+      "description": "Prima di entrare in campo appoggi le scarpe sul foglio adesivo, che raccoglie la polvere dalle suole.",
+      "featured": true,
+      "variants": [
+        {
+          "name": "Standard",
+          "price": 80
+        },
+        {
+          "name": "Con logo",
+          "price": 130
+        }
+      ],
+      "illustration": "assets/illustrazioni/pedana.svg"
+    },
+    {
+      "id": "ricarica",
+      "name": "Ricarica 30 fogli",
+      "description": "Blocchi da 30 fogli a strappo per la pedana. Con l'abbonamento arrivano ogni mese, senza pensarci.",
+      "featured": true,
+      "variants": [
+        {
+          "name": "Una volta",
+          "price": 12
+        },
+        {
+          "name": "Ogni mese",
+          "price": 12
+        }
+      ],
+      "illustration": "assets/illustrazioni/ricarica.svg"
+    },
+    {
+      "id": "rastrelliera",
+      "name": "Rastrelliera da tiro",
+      "description": "Inclinata in modo da passarti il pallone: oltre a tenerli in ordine, serve negli allenamenti al tiro.",
+      "featured": true,
+      "availability": "Su richiesta",
+      "illustration": null
+    }
+  ],
+  "faq": [
+    {
+      "question": "I palloni Envy si possono usare per giocare?",
+      "answer": "Sì. Sono palloni regolamentari in pelle, prodotti nella stessa fabbrica che lavora per i grandi marchi: la qualità è la stessa, cambia il disegno."
+    },
+    {
+      "question": "Quanti esemplari ci sono di ogni pallone?",
+      "answer": "Ogni modello esce in serie limitata. Del Green Court, in erba sintetica, ne esistono solo tre in tutto il mondo."
+    },
+    {
+      "question": "Il Banana Peel profuma davvero?",
+      "answer": "Sì. Filippo è riuscito a dargli un profumo di banana: ci si accorge solo avvicinandolo."
+    },
+    {
+      "question": "Come funziona il pallone per la mia società?",
+      "answer": "Ci mandi logo, colori sociali e quantità. Filippo disegna il pallone e ti manda il render: lo approvi o chiedi modifiche, poi si va in produzione. Il logo è in rilievo."
+    },
+    {
+      "question": "Posso mettere uno sponsor sul pallone?",
+      "answer": "Sì. Il pallone diventa uno spazio per lo sponsor, visibile in ogni allenamento e in ogni partita."
+    },
+    {
+      "question": "Come funzionano le ricariche della pedana?",
+      "answer": "Sono blocchi da 30 fogli adesivi a strappo. Puoi comprarle una volta o riceverle ogni mese con l'abbonamento."
+    }
+  ],
+  "upcoming": [
+    {
+      "name": "San Francesco",
+      "description": "Uno dei primi pezzi unici di Filippo, con l'immagine di San Francesco disegnata da lui.",
+      "illustration": "assets/illustrazioni/san-francesco.svg"
+    },
+    {
+      "name": "Linea alligatore",
+      "description": "Pelle con effetto alligatore al posto della classica grana, in colori forti come fucsia e turchese.",
+      "illustration": "assets/illustrazioni/linea-alligatore.svg"
+    }
+  ]
+}

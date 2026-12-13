@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ENVY — Demo di Filippo Serci</title>
+<meta name="description" content="ENVY, i palloni da basket personalizzati di Filippo Serci. Esplora la prima collezione.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/sezioni-sito.css">
+</head>
+<body>
+<header class="header" id="inizio">
+  <a class="logo" href="#inizio" aria-label="ENVY, inizio"><span class="logo-e" aria-hidden="true">E</span>NVY<span class="logo-dot" aria-hidden="true">.</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
+  <nav class="nav" id="main-nav" aria-label="Navigazione principale">
+    <a href="#collezione">Collezione</a>
+    <a href="#storie">Envy Times</a>
+    <a href="#societa">Per le società</a>
+    <a class="mobile-nav-link" href="#accessori">Per il campo</a>
+    <a class="mobile-nav-link" href="#domande">Domande frequenti</a>
+    <a href="#studio">Lo studio</a>
+  </nav>
+  <button class="cart-open" type="button" aria-haspopup="dialog">Carrello <span id="cart-count">0</span></button>
+</header>
+<main>
+  <section class="hero" aria-labelledby="titolo">
+    <div class="hero-grid">
+      <div class="intro">
+        <p class="eyebrow">Palloni da basket personalizzati</p>
+        <h1 id="titolo">Gli altri<br> palloni ti<br> invidieranno</h1>
+        <p class="intro-copy">Un pallone da basket diventa la superficie su cui Filippo Serci disegna uno squalo, una medusa o il circuito di una scheda elettronica.</p>
+        <div class="hero-actions">
+          <!-- catalogo:scopri-hero:inizio --><button type="button" class="button hero-discover" aria-haspopup="dialog" data-model="leonardo"><span class="hero-discover-label">Scopri Leonardo</span><span aria-hidden="true">↗</span></button><!-- catalogo:scopri-hero:fine -->
+          <a class="hero-collection-link" href="#collezione">Tutta la collezione <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="stage" data-tone="dark">
+        <!-- catalogo:foto-hero:inizio --><img class="stage-photo" src="assets/envy-leonardo.webp" alt="Pallone Leonardo. Scrittura speculare e toni da carta antica." width="720" height="720" fetchpriority="high"><!-- catalogo:foto-hero:fine -->
+        <canvas class="product-canvas" hidden tabindex="0" role="img" aria-describedby="rotation-instructions"></canvas>
+        <div class="rotation-controls" hidden>
+          <span id="rotation-instructions">Trascina per ruotare <span class="keyboard-hint">o usa le frecce</span></span>
+          <button type="button" class="rotation-pause">Metti in pausa</button>
+        </div>
+        <figcaption class="stage-meta" aria-live="polite">
+          <!-- catalogo:nome-hero:inizio --><strong class="stage-name">Leonardo</strong><!-- catalogo:nome-hero:fine -->
+        </figcaption>
+      </figure>
+    </div>
+    <ul class="product-select" aria-label="Scegli il pallone da vedere in primo piano"><!-- catalogo:selettore:inizio --><li><button type="button" aria-pressed="true" data-model="leonardo"><span class="product-thumb"><img src="assets/envy-leonardo.webp" alt="" style="width:142.51510660129975%;height:142.51510660129975%;transform:translate(-52.5%, -50.3%)"></span><span>Leonardo</span></button></li>
+      <li><button type="button" aria-pressed="false" data-model="shark"><span class="product-thumb"><img src="assets/envy-hero.webp" alt="" style="width:147.03287655119686%;height:147.03287655119686%;transform:translate(-50%, -47.3%)"></span><span>Shark</span></button></li>
+      <li><button type="button" aria-pressed="false" data-model="jellyfish"><span class="product-thumb"><img src="assets/envy-jellyfish.webp" alt="" style="width:199.29846938775512%;height:193.99394738884146%;transform:translate(-49.7%, -49.1%)"></span><span>Jellyfish</span></button></li>
+      <li><button type="button" aria-pressed="false" data-model="grass"><span class="product-thumb"><img src="assets/envy-grass.webp" alt="" style="width:174.72742521666203%;height:175.3278631040045%;transform:translate(-49.2%, -50.6%)"></span><span>Grass</span></button></li>
+      <li><button type="button" aria-pressed="false" data-model="cyber"><span class="product-thumb"><img src="assets/envy-cyber.webp" alt="" style="width:137.52131580394962%;height:139.78194017332962%;transform:translate(-49.3%, -49.2%)"></span><span>Cyber</span></button></li>
+      <li><button type="button" aria-pressed="false" data-model="banana"><span class="product-thumb"><img src="assets/envy-banana.webp" alt="" style="width:172.36624379481523%;height:171.78588607160037%;transform:translate(-50.6%, -48.699999999999996%)"></span><span>Banana</span></button></li><!-- catalogo:selettore:fine --></ul>
+  </section>
+  <section class="collection" id="collezione" aria-labelledby="collection-title">
+    <div class="collection-inner">
+      <div class="collection-head">
+        <h2 id="collection-title">La collezione</h2>
+        <p>Ogni pallone racconta una storia di Filippo: un artista, un ricordo, un’ossessione. In arrivo anche San Francesco e la linea in pelle effetto alligatore.</p>
+      </div>
+      <div class="cards"><!-- catalogo:collezione:inizio --><article class="card">
+          <div class="card-photo" style="--glow:#9a6928;--shade:#2a1a0b">
+            <div class="card-ball"><div class="ball-crop"><img src="assets/envy-leonardo.webp" alt="" loading="lazy" style="width:142.51510660129975%;height:142.51510660129975%;transform:translate(-52.5%, -50.3%)"></div></div>
+            
+          </div>
+          <div class="card-body">
+            <h3><button class="card-open" type="button" aria-haspopup="dialog" data-model="leonardo">Leonardo</button></h3>
+            <span class="card-price">189 €</span>
+            <p class="card-edition">Bassorilievo · serie limitata</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-photo" style="--glow:#606970;--shade:#16191c">
+            <div class="card-ball"><div class="ball-crop"><img src="assets/envy-hero.webp" alt="" loading="lazy" style="width:147.03287655119686%;height:147.03287655119686%;transform:translate(-50%, -47.3%)"></div></div>
+            
+          </div>
+          <div class="card-body">
+            <h3><button class="card-open" type="button" aria-haspopup="dialog" data-model="shark">Shark</button></h3>
+            <span class="card-price">189 €</span>
+            <p class="card-edition">Bassorilievo · serie limitata</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-photo" style="--glow:#a53267;--shade:#2a0a1c">
+            <div class="card-ball"><div class="ball-crop"><img src="assets/envy-jellyfish.webp" alt="" loading="lazy" style="width:199.29846938775512%;height:193.99394738884146%;transform:translate(-49.7%, -49.1%)"></div></div>
+            
+          </div>
+          <div class="card-body">
+            <h3><button class="card-open" type="button" aria-haspopup="dialog" data-model="jellyfish">Jellyfish</button></h3>
+            <span class="card-price">169 €</span>
+            <p class="card-edition">Serie limitata · tra i primi pezzi</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-photo" style="--glow:#477122;--shade:#0e1a07">
+            <div class="card-ball"><div class="ball-crop"><img src="assets/envy-grass.webp" alt="" loading="lazy" style="width:174.72742521666203%;height:175.3278631040045%;transform:translate(-49.2%, -50.6%)"></div></div>
+            <span class="card-tag">3 esemplari</span>
+          </div>
+          <div class="card-body">
+            <h3><button class="card-open" type="button" aria-haspopup="dialog" data-model="grass">Green Court</button></h3>
+            <span class="card-price">490 €</span>
+            <p class="card-edition">3 esemplari al mondo</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-photo" style="--glow:#22613e;--shade:#06180e">
+            <div class="card-ball"><div class="ball-crop"><img src="assets/envy-cyber.webp" alt="" loading="lazy" style="width:137.52131580394962%;height:139.78194017332962%;transform:translate(-49.3%, -49.2%)"></div></div>
+            
+          </div>
+          <div class="card-body">
+            <h3><button class="card-open" type="button" aria-haspopup="dialog" data-model="cyber">Cyber Circuit</button></h3>
+            <span class="card-price">169 €</span>
+            <p class="card-edition">Serie limitata</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-photo" style="--glow:#a88a1a;--shade:#2a2104">
+            <div class="card-ball"><div class="ball-crop"><img src="assets/envy-banana.webp" alt="" loading="lazy" style="width:172.36624379481523%;height:171.78588607160037%;transform:translate(-50.6%, -48.699999999999996%)"></div></div>
+            
+          </div>
+          <div class="card-body">
+            <h3><button class="card-open" type="button" aria-haspopup="dialog" data-model="banana">Banana Peel</button></h3>
+            <span class="card-price">169 €</span>
+            <p class="card-edition">Profumato · serie limitata</p>
+          </div>
+        </article><!-- catalogo:collezione:fine --></div>
+      <p class="collection-note">Prezzi di esempio e dettagli delle edizioni da confermare con Filippo.</p>
+    </div>
+  </section>
+  <section class="home-band times" id="storie" aria-labelledby="times-title">
+    <div class="home-wrap">
+      <header class="times-masthead">
+        <h2 id="times-title">Envy Times</h2>
+        <p>Storie del basket, raccontate come notizie</p>
+      </header>
+      <!-- catalogo:times-apertura:inizio --><article class="times-lead"><div><p class="times-date">Springfield, dicembre 1891</p>
+          <h3>Un professore appende due cesti di pesche e inventa un nuovo sport</h3>
+          <p class="times-deck">James Naismith deve tenere occupata una classe d’inverno, al chiuso. Scrive tredici regole e le appende in palestra.</p>
+          <p>I cesti hanno ancora il fondo: dopo ogni canestro qualcuno deve recuperare la palla. Il gioco si chiama semplicemente <i lang="en">basket ball</i>. Chissà se qualcuno, secoli prima, aveva già fatto lo stesso schizzo.</p>
+          <button type="button" class="times-product" data-model="leonardo" aria-haspopup="dialog">Il pallone che lo racconta: Leonardo <span aria-hidden="true">→</span></button></div><figure>
+          <img src="assets/editorial/h-naismith.webp" alt="James Naismith con un pallone e un cesto di pesche" width="760" height="1000" loading="lazy" decoding="async">
+          <figcaption>James Naismith con un pallone e un cesto di pesche, come quelli del primo canestro.</figcaption>
+        </figure></article><!-- catalogo:times-apertura:fine -->
+      <div class="times-grid"><!-- catalogo:times-articoli:inizio --><article><figure>
+          <img src="assets/editorial/h-medaglia-1936.webp" alt="Medaglia olimpica di Berlino" width="1000" height="977" loading="lazy" decoding="async">
+          <figcaption>La medaglia d’oro dei Giochi di Berlino 1936.</figcaption>
+        </figure><p class="times-date">Berlino, 1936</p>
+          <h3>Finale olimpica sotto la pioggia, su un campo all’aperto</h3>
+          
+          <p>Il basket debutta ai Giochi e la finale si gioca su campi da tennis in terra, trasformati in fango. Stati Uniti 19, Canada 8: palleggiare è quasi impossibile.</p>
+          <button type="button" class="times-product" data-model="grass" aria-haspopup="dialog">Il pallone: Green Court <span aria-hidden="true">→</span></button></article>
+        <article><figure>
+          <img src="assets/editorial/h-syracuse.webp" alt="Foto di squadra dei Syracuse Nationals" width="1000" height="749" loading="lazy" decoding="async">
+          <figcaption>I Syracuse Nationals nella stagione 1958–59.</figcaption>
+        </figure><p class="times-date">Syracuse, 1954</p>
+          <h3>Ventiquattro secondi per tirare: il cronometro cambia il gioco</h3>
+          
+          <p>Le squadre in vantaggio tenevano palla per minuti interi. Arriva il cronometro dei 24 secondi e le partite tornano veloci e piene di canestri.</p>
+          <button type="button" class="times-product" data-model="cyber" aria-haspopup="dialog">Il pallone: Cyber Circuit <span aria-hidden="true">→</span></button></article>
+        <article><figure>
+          <img src="assets/editorial/h-butler-fieldhouse.webp" alt="Veduta della Butler Fieldhouse di Indianapolis" width="1000" height="621" loading="lazy" decoding="async">
+          <figcaption>La Butler Fieldhouse di Indianapolis, la palestra di Tony Hinkle.</figcaption>
+        </figure><p class="times-date">Indianapolis, fine anni Cinquanta</p>
+          <h3>Il pallone diventa arancione per farsi vedere</h3>
+          
+          <p>Il marrone scuro si confondeva con il parquet e con il pubblico. Un allenatore propone un colore più acceso, e da allora il pallone da basket è arancione.</p>
+          <button type="button" class="times-product" data-model="banana" aria-haspopup="dialog">Il pallone: Banana Peel <span aria-hidden="true">→</span></button></article>
+        <article><figure>
+          <img class="times-top-crop" src="assets/editorial/h-primo-campo.webp" alt="Un cesto appeso alla balconata della palestra" width="514" height="740" loading="lazy" decoding="async">
+          <figcaption>Il primo campo, a Springfield: il cesto appeso alla balconata.</figcaption>
+        </figure><p class="times-date">Le prime palestre</p>
+          <h3>Nasce il tabellone, contro il pubblico</h3>
+          
+          <p>Gli spettatori dalle balconate deviavano i tiri degli avversari. Per fermarli, dietro il cesto compare una tavola: il tabellone.</p>
+          <button type="button" class="times-product" data-model="shark" aria-haspopup="dialog">Il pallone: Shark <span aria-hidden="true">→</span></button></article>
+        <article><figure>
+          <img class="times-document" src="assets/editorial/h-regole-1891.webp" alt="Riproduzione del documento delle prime regole del basket" width="1000" height="609" loading="lazy" decoding="async">
+          <figcaption>La prima stesura delle regole, dicembre 1891.</figcaption>
+        </figure><p class="times-date">Le regole del 1891</p>
+          <h3>Vietato correre con la palla in mano</h3>
+          
+          <p>Nelle tredici regole originali la palla si poteva solo passare. Il palleggio arriverà dopo, quando i giocatori scoprono che possono avanzare facendola rimbalzare.</p>
+          <button type="button" class="times-product" data-model="leonardo" aria-haspopup="dialog">Il pallone: Leonardo <span aria-hidden="true">→</span></button></article>
+        <article><figure>
+          <img class="times-color" src="assets/collection/jellyfish-detail.webp" alt="Dettaglio della medusa dipinta sul pallone Jellyfish" width="1000" height="750" loading="lazy" decoding="async">
+          <figcaption>Jellyfish, dettaglio.</figcaption>
+        </figure><p class="times-date">Oggi, in Sardegna</p>
+          <h3>Un artista disegna palloni che gli altri invidiano</h3>
+          
+          <p>Regolamentari, in pelle, dalla stessa fabbrica dei grandi marchi. Ma ognuno con una storia: meduse, squali, circuiti, perfino una buccia di banana che profuma.</p>
+          <button type="button" class="times-product" data-model="jellyfish" aria-haspopup="dialog">Il pallone: Jellyfish <span aria-hidden="true">→</span></button></article><!-- catalogo:times-articoli:fine --></div>
+      <p class="times-note">Testi, didascalie e crediti delle immagini d’archivio da verificare prima della pubblicazione.</p>
+      <details class="times-credits">
+        <summary>Crediti delle immagini d’archivio</summary>
+        <p>Fonte indicata nel materiale di progetto: Wikimedia Commons.</p>
+        <ul><!-- catalogo:times-crediti:inizio --><li>Dr. James Naismith.jpg</li>
+          <li>Olympic Gold Medal 1936.png</li>
+          <li>1958–59 Syracuse Nationals.jpeg</li>
+          <li>Hinkle Fieldhouse postcard – DPLA – 086c9d9feb30b0fa9ca61ab8734ab4ad.jpg</li>
+          <li>Firstbasketball.jpg</li>
+          <li>Naismith Rules of Basketball 1892 first draft.jpg</li><!-- catalogo:times-crediti:fine --></ul>
+      </details>
+    </div>
+  </section>
+  <section class="home-band drops" id="drop" aria-labelledby="drops-title">
+    <div class="home-wrap">
+      <div>
+        <h2 id="drops-title">I prossimi pezzi</h2>
+        <p class="drops-lead">Due nuovi palloni sono in lavorazione. Prova la lista d’attesa per le prossime uscite in serie limitata.</p>
+        <form class="drops-form" id="drops-form">
+          <input type="email" placeholder="nome@email.it" aria-label="Email per la lista d’attesa" required>
+          <button type="submit" class="preview-submit">Avvisami</button>
+          <p class="preview-note">Lista d’attesa demo.</p>
+          <p class="preview-feedback" role="status"></p>
+        </form>
+      </div>
+      <div class="drops-grid"><!-- catalogo:prossimi-pezzi:inizio --><article class="drops-card"><img class="" src="assets/illustrazioni/san-francesco.svg" alt="" loading="lazy"><span class="drops-status">Presto</span><h3>San Francesco</h3><p>Uno dei primi pezzi unici di Filippo, con l&#39;immagine di San Francesco disegnata da lui.</p></article>
+        <article class="drops-card"><img class="" src="assets/illustrazioni/linea-alligatore.svg" alt="" loading="lazy"><span class="drops-status">Presto</span><h3>Linea alligatore</h3><p>Pelle con effetto alligatore al posto della classica grana, in colori forti come fucsia e turchese.</p></article><!-- catalogo:prossimi-pezzi:fine --></div>
+    </div>
+  </section>
+  <section class="home-band club" id="societa" aria-labelledby="club-title">
+  <div class="home-wrap">
+    <div>
+      <h2 id="club-title">Il pallone della tua squadra</h2>
+      <p class="club-lead">I colori sociali e il logo in rilievo, sullo stesso pallone regolamentare. C'è spazio anche per uno sponsor: lo vedono tutti a ogni palleggio, non solo sullo striscione.</p>
+      <ol class="club-steps"><li>Mandi logo, colori e quantità</li><li>Filippo disegna il pallone e ti manda il render</li><li>Approvi o chiedi modifiche</li><li>Produzione e consegna</li></ol>
+    </div>
+    <form class="club-config" id="club-config">
+      <svg id="club-ball" viewBox="0 0 300 300" role="img" aria-label="Anteprima del pallone personalizzato"><defs><radialGradient id="club-sh" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient><pattern id="club-pb" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#000" opacity=".16"/></pattern><clipPath id="club-cl"><circle cx="150" cy="150" r="128"/></clipPath><path id="club-arc" d="M66 150a84 84 0 0 1 168 0"/><path id="club-arc2" d="M58 160a92 92 0 0 0 184 0"/></defs>
+ <ellipse cx="150" cy="288" rx="92" ry="9" fill="#000" opacity=".5"/>
+ <circle cx="150" cy="150" r="128" fill="var(--club-body)"/><circle cx="150" cy="150" r="128" fill="url(#club-pb)"/>
+ <g clip-path="url(#club-cl)" fill="none" stroke="var(--club-seam)" stroke-width="6"><path d="M150 22v256M22 150h256"/><path d="M62 52c44 52 44 144 0 196M238 52c-44 52-44 144 0 196"/></g>
+ <circle cx="150" cy="150" r="40" fill="var(--club-seam)"/><text class="club-initials" x="150" y="163" text-anchor="middle" font-family="Big Shoulders Display,Impact" font-weight="900" font-size="38" fill="var(--club-body)">BP</text>
+ <text font-family="Archivo,sans-serif" font-weight="700" font-size="15" letter-spacing="2" fill="var(--club-seam)"><textPath class="club-name-text" href="#club-arc" startOffset="50%" text-anchor="middle">BASKET PIRRI</textPath></text>
+ <text font-family="system-ui,sans-serif" font-weight="700" font-size="14" letter-spacing="1.5" fill="var(--club-seam)" opacity=".9"><textPath class="club-sponsor-text" href="#club-arc2" startOffset="50%" text-anchor="middle"></textPath></text>
+ <circle cx="150" cy="150" r="128" fill="url(#club-sh)"/></svg>
+      <div class="club-row">
+        <div class="club-control"><span id="club-color-label">Colore principale</span><div class="club-swatches" id="club-colors" role="group" aria-labelledby="club-color-label"></div></div>
+        <div class="club-control"><span id="club-seams-label">Colore delle cuciture</span><div class="club-swatches" id="club-seams" role="group" aria-labelledby="club-seams-label"></div></div>
+      </div>
+      <div class="club-row">
+        <label for="club-name">Nome della società<input type="text" id="club-name" value="Basket Pirri" maxlength="24"></label>
+        <label for="club-quantity">Quantità<input type="number" id="club-quantity" value="24" min="6" step="6"></label>
+      </div>
+      <label for="club-sponsor">Sponsor sul pallone (facoltativo)<input type="text" id="club-sponsor" value="" maxlength="22" placeholder="Nome dello sponsor"></label>
+      <label class="club-kit" for="club-kit"><input type="checkbox" id="club-kit"><span><b>Kit squadra</b> Aggiungi la pedana con il vostro logo e le ricariche ogni mese: palloni e campo con la stessa identità.</span></label>
+      <label for="club-email">Email per ricevere il render<input type="email" id="club-email" placeholder="nome@societa.it" required></label>
+      <button class="preview-submit" type="submit">Richiedi il render</button>
+      <p class="preview-note">Modalità demo. I dati restano su questa pagina.</p>
+      <p class="preview-feedback" role="status"></p>
+    </form>
+  </div>
+</section>
+  <section class="home-band equipment" id="accessori" aria-labelledby="equipment-title">
+    <div class="home-wrap">
+      <h2 id="equipment-title">Per il campo</h2>
+      <p class="equipment-lead">Nati da Envy, pensati per chi gioca davvero. Belli, ma prima di tutto utili.</p>
+      <div class="equipment-grid"><!-- catalogo:accessori:inizio --><article class="equipment-item"><img class="equipment-art" src="assets/illustrazioni/pedana.svg" alt="" loading="lazy"><h3>Pedana antipolvere</h3><p>Prima di entrare in campo appoggi le scarpe sul foglio adesivo, che raccoglie la polvere dalle suole.</p>
+        <div class="equipment-options"><span class="equipment-price" aria-live="polite">80 €</span><div class="equipment-variants" role="group" aria-label="Opzioni per Pedana antipolvere"><button type="button" aria-pressed="true" data-price="80 €">Standard</button><button type="button" aria-pressed="false" data-price="130 €">Con logo</button></div></div><button class="preview-submit equipment-add" type="button">Aggiungi</button></article>
+        <article class="equipment-item"><img class="equipment-art" src="assets/illustrazioni/ricarica.svg" alt="" loading="lazy"><h3>Ricarica 30 fogli</h3><p>Blocchi da 30 fogli a strappo per la pedana. Con l&#39;abbonamento arrivano ogni mese, senza pensarci.</p>
+        <div class="equipment-options"><span class="equipment-price" aria-live="polite">12 €</span><div class="equipment-variants" role="group" aria-label="Opzioni per Ricarica 30 fogli"><button type="button" aria-pressed="true" data-price="12 €">Una volta</button><button type="button" aria-pressed="false" data-price="12 €">Ogni mese</button></div></div><button class="preview-submit equipment-add" type="button">Aggiungi</button></article>
+        <article class="equipment-item"><svg class="equipment-art" viewBox="0 0 320 200" aria-hidden="true">
+    <path d="M40 70 280 120M40 70v110M280 120v60M150 93v87" fill="none" stroke="#9a948a" stroke-width="6" stroke-linecap="round"/>
+    <image href="assets/collection/leonardo-b.webp" x="34" y="18" width="51" height="51"/><image href="assets/collection/jellyfish.webp" x="80" y="28" width="51" height="51"/><image href="assets/collection/cyber.webp" x="126" y="38" width="51" height="51"/><image href="assets/collection/banana.webp" x="172" y="48" width="51" height="51"/><image href="assets/collection/shark.webp" x="218" y="58" width="51" height="51"/>
+  </svg><h3>Rastrelliera da tiro</h3><p>Inclinata in modo da passarti il pallone: oltre a tenerli in ordine, serve negli allenamenti al tiro.</p>
+        <div class="equipment-options"><span class="equipment-price" aria-live="polite">Su richiesta</span></div><a class="preview-submit equipment-learn" href="#societa">Chiedi informazioni</a></article><!-- catalogo:accessori:fine --></div>
+    </div>
+  </section>
+  <section class="home-band faq" id="domande" aria-labelledby="faq-title">
+    <div class="home-wrap">
+      <div>
+        <h2 id="faq-title">Domande frequenti</h2>
+        <p>Spedizioni, tempi e resi saranno aggiunti quando saranno definiti.</p>
+      </div>
+      <div class="faq-list"><!-- catalogo:faq:inizio --><details><summary>I palloni Envy si possono usare per giocare?</summary><p>Sì. Sono palloni regolamentari in pelle, prodotti nella stessa fabbrica che lavora per i grandi marchi: la qualità è la stessa, cambia il disegno.</p></details>
+        <details><summary>Quanti esemplari ci sono di ogni pallone?</summary><p>Ogni modello esce in serie limitata. Del Green Court, in erba sintetica, ne esistono solo tre in tutto il mondo.</p></details>
+        <details><summary>Il Banana Peel profuma davvero?</summary><p>Sì. Filippo è riuscito a dargli un profumo di banana: ci si accorge solo avvicinandolo.</p></details>
+        <details><summary>Come funziona il pallone per la mia società?</summary><p>Ci mandi logo, colori sociali e quantità. Filippo disegna il pallone e ti manda il render: lo approvi o chiedi modifiche, poi si va in produzione. Il logo è in rilievo.</p></details>
+        <details><summary>Posso mettere uno sponsor sul pallone?</summary><p>Sì. Il pallone diventa uno spazio per lo sponsor, visibile in ogni allenamento e in ogni partita.</p></details>
+        <details><summary>Come funzionano le ricariche della pedana?</summary><p>Sono blocchi da 30 fogli adesivi a strappo. Puoi comprarle una volta o riceverle ogni mese con l&#39;abbonamento.</p></details><!-- catalogo:faq:fine --></div>
+    </div>
+  </section>
+  <section class="home-band fil" id="studio" aria-labelledby="studio-title">
+  <div class="home-wrap">
+    <div class="fil-number">30+<small>anni di ricerca su colore, resina e materiali</small></div>
+    <div>
+      <h2 id="studio-title">Dietro ogni pallone c'è Filippo Serci</h2>
+      <p>Artista, designer e maker. Ha iniziato con l'aerografo nel 1991, poi resina, plexiglas, elettronica e stampa 3D. Envy mette tutto questo sul basket: un pallone di qualità identica a quelli famosi, ma più bello. Da qui il nome: invidia.</p>
+      <div class="fil-links">
+        <a class="preview-submit" href="https://communikeyexperience.github.io/the-art-of-possibility/">Visita il sito di Filippo</a>
+        <a class="fil-works" href="https://communikeyexperience.github.io/the-art-of-possibility/#selected-works">Sfoglia i lavori selezionati →</a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="home-wrap footer-meta">
+    <span>ENVY · Anteprima dimostrativa</span>
+    <nav class="footer-nav" aria-label="Navigazione a piè di pagina">
+      <a href="#collezione">Collezione</a>
+      <a href="#storie">Envy Times</a>
+      <a href="#societa">Per le società</a>
+      <a href="#drop">I prossimi pezzi</a>
+      <a href="#accessori">Per il campo</a>
+      <a href="#domande">Domande frequenti</a>
+      <a href="#inizio">Torna in alto ↑</a>
+    </nav>
+  </div>
+</footer>
+<dialog id="cart" aria-labelledby="cart-title" aria-describedby="cart-note">
+  <div class="dialog-head">
+    <h2 id="cart-title">Carrello demo</h2>
+    <form method="dialog"><button class="close-cart" aria-label="Chiudi carrello" autofocus>×</button></form>
+  </div>
+  <p id="cart-note">Puoi provare a scegliere i modelli e le quantità. Nessun ordine viene inviato.</p>
+  <ul class="cart-items"></ul>
+  <p id="empty-cart">Il carrello è vuoto.</p>
+</dialog>
+<dialog id="product-detail" aria-labelledby="product-detail-title">
+  <div class="product-detail-content">
+    <div class="dialog-head">
+      <h2 id="product-detail-title"></h2>
+      <form method="dialog"><button class="close-cart" aria-label="Chiudi scheda prodotto" autofocus>×</button></form>
+    </div>
+    <div class="product-gallery">
+      <figure class="product-gallery-photo" aria-live="polite"><img alt=""></figure>
+      <div class="product-gallery-views" role="group" aria-label="Viste del pallone"></div>
+    </div>
+    <p class="product-detail-description"></p>
+    <dl class="product-detail-features" aria-label="Caratteristiche del pallone"></dl>
+    <p class="product-detail-edition"></p>
+  </div>
+  <div class="product-detail-bar">
+    <p class="product-detail-cost"><strong class="product-detail-price"></strong><small>Prezzo di esempio</small></p>
+    <button class="add" type="button">Aggiungi al carrello demo <span aria-hidden="true">+</span></button>
+  </div>
+</dialog>
+<p class="status" role="status"></p>
+<script type="application/json" id="catalogo-prodotti"><!-- catalogo:dati-prodotti:inizio -->
+[{"id":"leonardo","name":"Leonardo","shortName":"Leonardo","hero":{"image":"assets/envy-leonardo.webp","description":"Scrittura speculare e toni da carta antica.","tone":"dark","projection":[0.525,0.503,0.358,0.358],"body":[0.65,0.43,0.2],"seam":[0.19,0.12,0.07]},"glow":"#9a6928","shade":"#2a1a0b","edition":"Bassorilievo · serie limitata","price":{"amount":189,"status":"example"},"story":"E se Leonardo avesse lasciato qualche appunto sul basket? Scritte da destra a sinistra, come le sue, e progetti immaginari del canestro, tutti disegnati da Filippo nel suo stile. Le parti in rilievo si sentono sotto le dita.","features":[{"label":"Superficie","value":"Dettagli in bassorilievo"}],"gallery":[{"image":"assets/collection/leonardo-b.webp","label":"Vista principale","alt":"Leonardo di tre quarti, con scrittura speculare sulle fasce del pallone."},{"image":"assets/collection/leonardo.webp","label":"Vista frontale","alt":"Leonardo di fronte, con il sigillo rosso e le annotazioni in rilievo."}],"priceLabel":"189 €"},{"id":"shark","name":"Shark","shortName":"Shark","hero":{"image":"assets/envy-hero.webp","description":"Le fauci di uno squalo seguono le linee del pallone.","tone":"dark","projection":[0.5,0.473,0.347,0.347],"body":[0.51,0.48,0.41],"seam":[0.08,0.08,0.07]},"glow":"#606970","shade":"#16191c","edition":"Bassorilievo · serie limitata","price":{"amount":189,"status":"example"},"story":"La livrea degli aerei della Seconda guerra mondiale: bocca di squalo, rivetti e fori di proiettile in rilievo. Un pallone da guardare e da toccare.","features":[{"label":"Superficie","value":"Rivetti e fori in bassorilievo"}],"gallery":[{"image":"assets/collection/shark.webp","label":"Vista frontale","alt":"Shark di fronte, con occhi e fauci di squalo."},{"image":"assets/collection/shark-b.webp","label":"Vista di tre quarti","alt":"Shark di tre quarti, con i rivetti e le fauci viste di lato."}],"priceLabel":"189 €"},{"id":"jellyfish","name":"Jellyfish","shortName":"Jellyfish","hero":{"image":"assets/envy-jellyfish.webp","description":"Una medusa azzurra su fondo fucsia e giallo.","tone":"light","projection":[0.497,0.491,0.256,0.263],"body":[0.76,0.13,0.37],"seam":[0.99,0.73,0.29]},"glow":"#a53267","shade":"#2a0a1c","edition":"Serie limitata · tra i primi pezzi","price":{"amount":169,"status":"example"},"story":"I colori del mare e le sue trasparenze, con le meduse che scorrono sugli spicchi. È uno dei primi palloni nati in Envy.","features":[{"label":"Motivo","value":"Meduse e trasparenze marine"}],"gallery":[{"image":"assets/collection/jellyfish.webp","label":"Vista intera","alt":"Jellyfish per intero, con la medusa azzurra su fondo fucsia e giallo."},{"image":"assets/collection/jellyfish-detail.webp","label":"Dettaglio della medusa","alt":"Macro della medusa e della grana della superficie del pallone Jellyfish."}],"priceLabel":"169 €"},{"id":"grass","name":"Green Court","shortName":"Grass","hero":{"image":"assets/envy-grass.webp","description":"Verde prato, attraversato da linee bianche.","tone":"light","projection":[0.492,0.506,0.292,0.291],"body":[0.28,0.43,0.1],"seam":[0.81,0.84,0.53]},"glow":"#477122","shade":"#0e1a07","edition":"3 esemplari al mondo","price":{"amount":490,"status":"example"},"tag":"3 esemplari","story":"Rivestito di erba sintetica: quando lo prendi in mano senti il prato. Un omaggio a chi divide la vita tra il campo da basket e quello da golf.","features":[{"label":"Superficie","value":"Erba sintetica"}],"gallery":[{"image":"assets/collection/grass.webp","label":"Vista intera","alt":"Green Court per intero, con il rivestimento verde e le linee bianche."},{"image":"assets/collection/grass-detail.webp","label":"Dettaglio del rivestimento","alt":"Macro dell’erba sintetica e delle linee bianche di Green Court."}],"priceLabel":"490 €"},{"id":"cyber","name":"Cyber Circuit","shortName":"Cyber","hero":{"image":"assets/envy-cyber.webp","description":"Tracce di un circuito stampato in verde e giallo.","tone":"light","projection":[0.493,0.492,0.371,0.365],"body":[0.16,0.5,0.22],"seam":[0.11,0.16,0.08]},"glow":"#22613e","shade":"#06180e","edition":"Serie limitata","price":{"amount":169,"status":"example"},"story":"Circuiti stampati inventati da Filippo, una pista alla volta: le schede elettroniche che, nella sua immaginazione, fanno partire il gioco.","features":[{"label":"Motivo","value":"Piste elettroniche disegnate da Filippo"}],"gallery":[{"image":"assets/collection/cyber.webp","label":"Vista principale","alt":"Cyber Circuit con le piste gialle del circuito sulla superficie verde."},{"image":"assets/collection/cyber-b.webp","label":"Seconda angolazione","alt":"Cyber Circuit da un’altra angolazione, con le piste che seguono gli spicchi del pallone."}],"priceLabel":"169 €"},{"id":"banana","name":"Banana Peel","shortName":"Banana","hero":{"image":"assets/envy-banana.webp","description":"Il giallo di una banana matura, macchie comprese.","tone":"light","projection":[0.506,0.487,0.296,0.297],"body":[0.95,0.71,0.08],"seam":[0.84,0.78,0.51]},"glow":"#a88a1a","shade":"#2a2104","edition":"Profumato · serie limitata","price":{"amount":169,"status":"example"},"story":"Giallo, con le macchie marroni di una buccia vera. Sembra solo un pallone giallo, finché non lo avvicini: profuma di banana.","features":[{"label":"Profumo","value":"Banana"}],"gallery":[{"image":"assets/collection/banana.webp","label":"Vista principale","alt":"Banana Peel, con la superficie gialla e le macchie della buccia."},{"image":"assets/collection/banana-b.webp","label":"Seconda angolazione","alt":"Banana Peel da un’altra angolazione, con le macchie della buccia e le linee chiare."}],"priceLabel":"169 €"}]
+<!-- catalogo:dati-prodotti:fine --></script>
+<script defer src="js/catalogo.js"></script>
+<script defer src="js/carrello.js"></script>
+<script defer src="js/schede.js"></script>
+<script defer src="js/sezioni.js"></script>
+<script defer src="js/sezioni-sito.js"></script>
+<script defer src="js/textures.js"></script>
+<script defer src="js/hero-3d.js"></script>
+</body>
+</html>
